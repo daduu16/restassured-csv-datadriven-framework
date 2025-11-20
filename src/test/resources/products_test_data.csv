@@ -1,0 +1,7 @@
+name,category,price,stock,expectedStatus
+Laptop,Electronics,1200.5,10,404
+Camera,Electronics,800,5,404
+,Electronics,999,3,404
+Phone,Electronics,-100,2,404
+Shoes,Fashion,79.99,50,404
+Watch,Fashion,,20,404
